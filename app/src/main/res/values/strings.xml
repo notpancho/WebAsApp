@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WebAsApp</string>
+    <string name="default_url">https://www.google.com</string>
+</resources>
